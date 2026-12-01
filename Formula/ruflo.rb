@@ -1,8 +1,8 @@
 class Ruflo < Formula
   desc "Enterprise AI orchestration platform for Claude"
   homepage "https://github.com/ruvnet/ruflo"
-  url "https://registry.npmjs.org/ruflo/-/ruflo-3.80.12.tgz"
-  sha256 "0ef23b0a9e1224ffb792b0f0f86925821ce3fa634909b834c3d595e19e3bf320"
+  url "https://registry.npmjs.org/ruflo/-/ruflo-3.81.0.tgz"
+  sha256 "39ee181f32df3bcb7b9164e58f1a5599c5252725d633f8ebc3ba8f509d6399f6"
   license "MIT"
 
   depends_on "node@24"
